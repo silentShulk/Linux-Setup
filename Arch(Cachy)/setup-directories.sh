@@ -12,7 +12,6 @@ gh repo clone silentShulk/Hyprland-Dots
 
 # Setting up manim venv
 uv python install
-cd ~/
 uv init --python 3.13 ManimProjects
 cd ManimProjects
 uv add manim opencv-python pillow
