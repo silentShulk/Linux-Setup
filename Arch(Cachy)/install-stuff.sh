@@ -45,7 +45,7 @@ sudo pacman -S --needed \
 
 # Fonts / Icons
 sudo pacman -S --needed \
-	ttf-jetbrainsmono-nerd \
+	ttf-jetbrains-mono-nerd \
 	ttf-material-symbols-variable \
 	ttf-material-symbols-variable \
 	papirus-icon-theme
