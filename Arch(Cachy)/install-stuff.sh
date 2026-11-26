@@ -82,9 +82,6 @@ sudo pacman -S --needed \
 	gpu-screen-recorder \
 	mangohud \
 	goverlay \
-	vkbasalt \
-	nvcontrol-git \
-	gpu-screen-recorder-gtk \
 	gpu-screen-recorder-ui
 
 # Other suff
@@ -103,4 +100,5 @@ sudo pacman -S --needed \
 
 # Coding
 paru -S --needed \
-	jetbrains-toolbox 
+	jetbrains-toolbox \
+	vkbasalt
