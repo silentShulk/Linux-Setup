@@ -2,7 +2,8 @@
 
 # General update
 if ! arch-update; then
-    echo "\n\nno-cachy :(\n\n"
+    printf "\n\nno-cachy :(\n\n"
+    sleep 2
 
     sudo pacman -Syu
     yay -Syu || paru -Syu
@@ -25,7 +26,7 @@ sudo pacman -S --needed \
 	zen-browser-bin \
 	chromium \
 	steam \
-	discord \
+	vesktop \
   	wine
 
 # Window manager / Desktop environment
@@ -46,6 +47,7 @@ sudo pacman -S --needed \
 sudo pacman -S --needed \
 	ttf-jetbrainsmono-nerd \
 	ttf-material-symbols-variable \
+	ttf-material-symbols-variable \
 	papirus-icon-theme
 
 # Utils
@@ -61,6 +63,7 @@ sudo pacman -S --needed \
 sudo pacman -S --needed \
 	zed \
 	vscodium \
+	rustup \
 	github-cli \
 	uv \
 	texlive-bin \
@@ -74,14 +77,15 @@ sudo pacman -S --needed \
 # GPU Tools substitutes
 sudo pacman -S --needed \
 	lact \
-	mangohud \
-  	goverlay \
 	gamescope \
 	gamemode \
-	nvidia-settings \    # NVIDIA Specific
-	nvidia-utils    # NVIDIA Specific
-
-sudo systemctl enable --now lactd
+	gpu-screen-recorder \
+	mangohud \
+	goverlay \
+	vkbasalt \
+	nvcontrol-git \
+	gpu-screen-recorder-gtk \
+	gpu-screen-recorder-ui
 
 # Other suff
 sudo pacman -S --needed \
@@ -99,13 +103,4 @@ sudo pacman -S --needed \
 
 # Coding
 paru -S --needed \
-	visual-studio-code-bin \
 	jetbrains-toolbox 
-
-
-
-# Other packages
-sh -c "$(curl -sS https://vencord.dev/install.sh)"    		      # Vencord
-curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh        # Rust
-curl -sS https://starship.rs/install.sh | sh		              # Starship
-git clone https://github.com/NvChad/starter ~/.config/nvim && nvim    # NvChad
