@@ -16,7 +16,8 @@ fi
 # Needed to install
 sudo pacman -S --needed \
 	neovim \
-	paru
+	paru \
+  ntfs-3g
 
 
 
@@ -72,7 +73,9 @@ sudo pacman -S --needed \
 	cairo \
 	pango \
 	arduino-cli \
-	arduino-language-server 
+	arduino-language-server \
+  bun \
+  webkit2gtk-4.1
 
 # GPU Tools substitutes
 sudo pacman -S --needed \
